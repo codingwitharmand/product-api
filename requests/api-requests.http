@@ -2,12 +2,14 @@
 GET http://localhost:8080/api/products
 
 ###
-@id=3
+@id=20
 GET http://localhost:8080/api/products/{{id}}
 
 ###
+@token=eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhcm1hbmQiLCJpYXQiOjE3NjU5MTEyNzYsImV4cCI6MTc2NTkxMjE3Nn0.gdJRh2YZm_s-WsXUTyR3aCm03zwxYJY3Rox2A_9chRQ
 POST http://localhost:8080/api/products
 Content-Type: application/json
+Authorization: Bearer {{token}}
 
 {
   "name": "iPhone 17 Pro",
@@ -18,6 +20,7 @@ Content-Type: application/json
 ###
 PUT http://localhost:8080/api/products/{{id}}
 Content-Type: application/json
+Authorization: Bearer {{token}}
 
 {
   "price": 1300,
@@ -26,6 +29,7 @@ Content-Type: application/json
 
 ###
 DELETE http://localhost:8080/api/products/{{id}}
+Authorization: Bearer {{token}}
 
 ### AUTH
 POST http://localhost:8080/api/auth/login

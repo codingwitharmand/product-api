@@ -14,3 +14,7 @@ spring:
 logging:
   level:
     org.springframework.security: DEBUG
+
+jwt:
+  secret: FDZjzAxxUOc/6kkRoFk3r/Ai2/zqJcx0aE50Wdzohcw=
+  expiration: 900000
